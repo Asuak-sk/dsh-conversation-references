@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation references",
+    "description": "Add web links, HTML pages, PDFs, Markdown, and text files to the current conversation as task reference materials. The References tray above the message composer supports several items at once, extracted-text previews, link retries, and removal; the model reads or searches them on demand through the reference_materials tool. Materials stay with that conversation, each file is limited to 20 MB, and files are processed locally on this host."
+  }
+}

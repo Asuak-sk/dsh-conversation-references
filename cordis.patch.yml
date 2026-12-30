@@ -1,0 +1,3 @@
+- insert:
+    - id: conversation-references
+      name: '@local/conversation-references'

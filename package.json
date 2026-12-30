@@ -1,0 +1,53 @@
+{
+  "name": "@local/conversation-references",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Attach links, HTML pages, PDFs, Markdown, and text files to a conversation as persistent reference materials.",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Asuak-sk/dsh-conversation-references.git"
+  },
+  "homepage": "https://github.com/Asuak-sk/dsh-conversation-references#readme",
+  "bugs": {
+    "url": "https://github.com/Asuak-sk/dsh-conversation-references/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-ui-renderer"
+      ]
+    }
+  },
+  "dependencies": {
+    "pdfjs-dist": "6.5.438"
+  }
+}
